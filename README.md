@@ -7,6 +7,9 @@ This repository contains a PDA, DPDA and a formal DPDA specifically constructed 
 **UPDATE (December 25, 2026)**  
 ------------------------------- 
 
+**CCR_Monograph.pdf:**  
+CCR General Theory Research Monograph (2429 pages)  
+
 **Semantic_Normalization_and_Realization_v9_2.pdf:**  
 Research Monograph in Mathematics (1313 pages)  
 
